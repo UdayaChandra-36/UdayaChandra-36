@@ -16,12 +16,10 @@ Building practical applications, exploring new technologies, and continuously im
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="https://linkedin.com/in/vasa-venkata-udaya-chandra">
+<a href="https://www.linkedin.com/in/vasa-venkata-udaya-chandra-447a9a279/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://www.instagram.com/uday_chandra_92">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
+
 <a href="https://leetcode.com/u/fHbjWyrA4u/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
@@ -128,13 +126,6 @@ Building practical applications, exploring new technologies, and continuously im
 
 ---
 
-## 💡 LeetCode Progress
-
-<p align="center">
-  <a href="https://leetcode.com/u/fHbjWyrA4u/">
-    <img src="https://leetcard.jacoblin.cool/fHbjWyrA4u?theme=light&font=Baloo&ext=heatmap" alt="LeetCode Statistics" />
-  </a>
-</p>
 
 ---
 
