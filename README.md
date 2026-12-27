@@ -118,10 +118,10 @@ Building practical applications, exploring new technologies, and continuously im
 
 ## 📈 Contribution Activity Graph
 
+<h2>📈 Contribution Activity Graph</h2>
+
 <p align="center">
-  <a href="https://github.com/UdayaChandra-36">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=UdayaChandra-36&bg_color=ffffff&color=2563eb&line=2563eb&point=1d4ed8&area=true&hide_border=true" alt="GitHub Contribution Activity Graph" />
-  </a>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=UdayaChandra-36&theme=github-compact&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" width="100%"/>
 </p>
 
 ---
