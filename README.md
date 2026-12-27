@@ -94,16 +94,12 @@ Building practical applications, exploring new technologies, and continuously im
 
 ---
 
-## 📊 GitHub Analytics
+<h2>📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=UdayaChandra-36&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=default" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UdayaChandra-36&layout=compact&hide_border=true&theme=default" alt="Top Languages" />
-</p>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=UdayaChandra-36&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FUdayaChandra-36&query=%24.public_repos&label=Public%20Repositories&color=blue&style=for-the-badge" alt="Public Repositories" />
-  <img src="https://img.shields.io/github/stars/UdayaChandra-36?style=for-the-badge&label=Stars%20Received&color=yellow" alt="Stars Received" />
+  <img width="40%" src="https://github-stats-extended.vercel.app/api/top-langs?username=UdayaChandra-36&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
