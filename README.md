@@ -116,7 +116,6 @@ Building practical applications, exploring new technologies, and continuously im
 
 ---
 
-## 📈 Contribution Activity Graph
 
 <h2>📈 Contribution Activity Graph</h2>
 
